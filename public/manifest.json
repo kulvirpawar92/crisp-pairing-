@@ -1,0 +1,13 @@
+{
+  "name": "Crisp Pairing",
+  "short_name": "CrispPair",
+  "description": "Name your sandwich. We'll match it to its one true crisp.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4ECD9",
+  "theme_color": "#D83A2B",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
